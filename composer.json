@@ -1,0 +1,17 @@
+{
+    "name": "xtypie/lab4",
+    "autoload": {
+        "psr-4": {
+            "Xtypie\\Lab4\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Xtypie",
+            "email": "xtypie2505@gmail.com"
+        }
+    ],
+    "require": {
+        "guzzlehttp/guzzle": "^7.10"
+    }
+}
