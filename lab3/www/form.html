@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Регистрация на онлайн-курс</title>
+    <style>
+        body { font-family: system-ui, sans-serif; max-width: 600px; margin: 40px auto; padding: 0 20px; }
+        label { display: block; margin-top: 10px; font-weight: 500; }
+        input, select { width: 100%; padding: 8px; margin-top: 4px; box-sizing: border-box; }
+        button { margin-top: 15px; padding: 10px 20px; background: #007bff; color: #fff; border: none; cursor: pointer; }
+        button:hover { background: #0056b3; }
+        .radio-group, .checkbox-group { margin-top: 10px; }
+        .radio-group label, .checkbox-group label { display: inline; font-weight: normal; }
+    </style>
+</head>
+<body>
+    <h1>Регистрация на онлайн-курс</h1>
+    <form id="myForm" action="process.php" method="POST">
+        <label>Имя: <input type="text" name="name" required></label>
+        <label>Email: <input type="email" name="email" required></label>
+        <label>Возраст: <input type="number" name="age" required></label>
+        <label>Дата начала курса: <input type="date" name="start_date" required></label>
+        <label>Курс:
+            <select name="course">
+                <option value="web">Веб-разработка</option>
+                <option value="python">Python</option>
+                <option value="design">Дизайн</option>
+                <option value="math">Математика</option>
+            </select>
+        </label>
+        <div class="checkbox-group">
+            <label><input type="checkbox" name="certificate" value="yes"> Нужен сертификат</label>
+        </div>
+        <div class="radio-group">
+            <p>Форма оплаты:</p>
+            <label><input type="radio" name="payment" value="full" required> Полная оплата</label>
+            <label><input type="radio" name="payment" value="installment"> Рассрочка</label>
+        </div>
+        <button type="submit">Зарегистрироваться</button>
+    </form>
+    <script src="script.js"></script>
+</body>
+</html>
